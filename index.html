@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        *{
+            border: 0;
+            margin: 0;
+        }
+        body{
+            background-color: #f4f4f4;
+        }
+        ul{
+            background-image:url('bg.png');
+            background-size: cover;
+            background-repeat: no-repeat;
+            height: 100vh;
+        }
+        li{
+            list-style: none;
+            font-size: 20px;
+            display:inline-block;
+            margin-left: 20px;
+            margin-top: 20px;
+            color: #f4f4f4;
+            text-transform: uppercase;
+        }
+        ul li:first-child{
+            margin-left: 30px;
+            margin-right: 150px;
+        }
+        ul li:last-child{
+            margin-left: 150px;
+        }
+        li:hover{
+            color: #f9cdcd;
+            cursor: pointer;
+        }
+
+        .g1 div{
+            display: inline-block;
+            vertical-align: top;
+        }
+        .g1 .text{
+            margin-left: 20px;
+            font-size: 30px;
+            margin-top: 40px;
+            color: #252422;
+        }
+        .g1 .text button{
+            border: 2px solid #252422;
+            color: #252422;
+            font-size: 12px;
+            padding: 5px 20px;
+            margin-top: 20px;
+            border-radius: 40px;
+            text-transform: uppercase;
+        }
+            .g1 .text button:hover{
+                background-color: #252422;
+                color: #f4f4f4;
+            }
+        .g1 .img{
+            margin-left: 300px;
+            margin-top: 40px;
+        }
+        img{
+            width:350px;
+        }
+
+        .g2{
+            margin-left:150px;
+            margin-top: 50px;
+        }
+        .g2 div{
+            display: inline-block;
+            text-transform: uppercase;
+            color: #252422;
+            font-weight: bold;
+            margin-left: 20px;
+        }
+        .g2 h4{
+            font-size: 17px;
+            margin-bottom: 10px;
+        }
+        .g2 p{
+            font-size: 14px;
+        }
+        .g3{            
+            margin-top:100px;
+            margin-left: 50px;
+            margin-bottom: 350px;
+        }
+        .g3 div{
+            display: inline-block;
+            margin-left: 100px;
+            width: 300px;
+            height: 150px;
+            vertical-align: top;
+            margin-top: 100px;
+        }
+        .g3 div img{
+            width: 200px;
+            height: 100px;
+            margin-bottom: 100px;
+        }
+        .g3 h2{
+            text-transform: uppercase;
+            font-size: 40px;
+        } 
+        .g3 h4{
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+        .g3 p{
+            font-size: 17px;
+        }
+        .g3 .p2{
+            margin-top: 300px;
+        }
+        .g4{
+            margin-top: 100px;
+            font-size: 30px;
+            text-transform: uppercase;
+            background-color: #252422;
+            padding: 20px 0;
+        }
+        .g4 div{
+            color: #f9cdcd;
+            display: inline-block;
+            margin-left: 30px;
+        }
+        .g4 h6{
+            margin: 20px 0;
+        }
+        .g4 div button{
+            background-color: transparent;
+            border: 1px solid #f9cdcd;
+            padding: 5px 30px;
+            border-radius: 40px;
+            font-size: 14px; 
+            color: #f9cdcd;
+        }
+        .g4 div button:hover{
+            background-color: #f9cdcd;
+            color: #252422;
+        }
+    .g4 img{
+            margin-left: 400px;
+            height: 360px;
+        }
+        .g5 .fea{
+            display: inline-block;
+            margin-left: 50px;
+            margin-top: 50px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+
+        }
+        .g5 .fea h2{
+            font-size: 35px;
+        }
+        .g5 .fea button{
+            margin-left: 900px;
+            background-color: transparent;
+            border: 1px solid #252422;
+            padding: 5px 30px;
+            border-radius: 40px;
+            font-size: 16px; 
+            color: #252422;
+        }
+        .g5 .fea button:hover{
+            background-color: #252422;
+            color: #f4f4f4;
+        }
+        .g5 div{
+            display: inline-block;
+            margin-left: 50px;
+
+        }
+        .g5 div img{
+            height: 220px;
+        }
+        .g5 div .text{
+            margin-left: 20px;
+            vertical-align: top;
+            text-transform: uppercase;
+        }
+        .g5 div p:first-child{
+            font-size: 30px;
+        }
+        .g5 div p:last-child{
+            vertical-align: bottom;
+            margin-top: 80px;
+            font-size: 20px;
+        }
+
+
+        hr{
+            border-top: 2px solid #252422;
+            margin-bottom: 20px;
+            margin-top: 20px;
+            margin-left: 100px;
+            width: 80%;     
+        }
+
+        .g6{
+            background-color: #252422;
+            margin-top: 50px;
+            width: 100%;
+            padding:40px 0  20px 0;
+            color: #f4f4f4;
+        }
+        .g6 div:first-child div,
+        .g6 .d p{
+            display: inline-block;
+            margin-left: 60px;
+        }
+        .g6 div h3{
+            font-size: 40px;
+        }
+        .g6 div .p1{
+            margin-left: 700px;
+            font-size: 20px;
+        }
+        .g6 .d p{
+            margin-top: 60px;
+            font-size: 17px;
+            text-transform: uppercase;
+        }
+        .g6 .d p:not(p:first-child){
+            margin-left: 230px;
+        }
+
+</style>
+    <title>Document</title>
+</head>
+<body>
+    <ul>
+        <li>Basic/Dept &reg;</li>
+        <li>Work</li>
+        <li>About</li>
+        <li>News</li>
+        <li>Thinking</li>
+        <li>Pledge</li>
+        <li>Careers</li>
+        <li>Contact</li>
+        <li>...</li>
+    </ul>
+    <div class="g1">
+        <div class="text">
+            <p>BASIC/DEPT<span>&reg;</span> is a globle branding<br>and digital design agency building<br> products, services and eCommeerce<br>experiences that turn cultural values into company value.</p>
+            <button>See the work</button>
+        </div>
+        <div class="img">
+            <img src="g1.PNG"/>
+        </div>
+    </div>
+    <div class="g2">
+        <div class="g21">
+            <img src="g21.PNG"/>
+            <h4>Patagonia</h4>
+            <p>An ecommerce experience<br>driven by patagonia's<br>brand mission</p>
+        </div>
+        <div class="g22">
+            <img src="g22.PNG"/>
+            <h4>Wilson</h4>
+            <p class="p2">a century-old sports<br>brand finding its place in<br>culture</p>
+        </div>
+        <div class="g22">
+            <img src="g23.PNG"/>
+            <h4>Google store</h4>
+            <p>An ecommerce experience<br>helping google bringits hardware<br> to people across the globe</p>
+        </div>
+    </div>
+    <div  class="g3">
+        <h2>Featured<br> Engagements</h2>
+        <div>
+            <img src="go.png"/>
+            <h4>Google</h4>
+            <p>Our embedded partnership with Google is<br>as deep as it gets. We're the lead creative<br> agency for Google Store and provide<br>
+            strategy, design, and prototyping to other <br> divisions. lean more about our partnership <span>here</span></p>
+        </div>
+        <div>
+            <img src="kf.PNG"/>
+            <h4>KFC</h4>
+            <p>An award-winning global,digital<br>transformation engagement spanning<br>eCommerce,mobile app, and new drive<br>thru experiences.Bringing KFC's brand<br>story to life while marking it easier for<br>cusrtomers to buy chicken.learn more<br> about our partnership <span>here</span></p>
+        </div>
+        <div>
+            <img src="wi.png"/>
+            <h4>Wilson</h4>
+            <p>Areimagining of Wilson's brand visual<br> identity,and brand campaign,to support a<br>new product drop and the launch of the<br> frist brick and mortar retail location in the <br>brand's 108-year history.Read our full<br>case study<span>here</span>  <span>here</span></p>
+        </div>
+    </div>
+    <div class="g4">
+        <div>
+            <h2>BASIC/DEPT&reg;<br>helps<br>brands<span>&dot;</span><br>connect W/<br>culture</h2>
+            <h6>adweek(agency spotlight)</h6>
+            <button>about us</button>
+        </div>
+        <div>
+            <img src="g41.png"/>
+        </div>
+    </div>
+    <div class="g5">
+        <div class="fea">
+            <div><h2>Featured<br>News</h2></div>
+            <div><button>view all</button></div>
+        </div>
+        <div class="g51">
+            <div>
+                <img src="g51.PNG"/>
+            </div>
+            <div  class="text">
+                <p>basic earns 12 nominations in<br>26th annnual where aw </p>
+                <p>Press 10.11.24</p>
+            </div>
+
+        </div>
+        <hr>
+        <div class="g51">
+            <div>
+                <img src="g52.PNG"/>
+            </div>
+            <div  class="text">
+                <p>Tomorrow’s shopper: Five<br> ways brands can reach<br> Gen Alpha today</p>
+                <p>Press 10.11.24</p>
+            </div>
+        </div>
+        <hr>
+        <div class="g51">
+            <div>
+                <img src="g53.PNG"/>
+            </div>
+            <div  class="text">
+                <p>Generation Alpha: Say<br> hello to tomorrow’s<br> shopper</p>
+                <p>Press 7.22.24</p>
+            </div>
+        </div>
+        <hr>
+        <div class="g51">
+            <div>
+                <img src="g54.PNG"/>
+            </div>
+            <div  class="text">
+                <p>The Future of Fashion and<br> AI at Glossy's Ecommerce<br> Summit</p>
+                <p>Press 6.13.24</p>
+            </div>
+        </div>
+        <hr/>
+        <div class="g51">
+            <div>
+                <img src="g55.PNG"/>
+            </div>
+            <div  class="text">
+                <p>New Projects on the<br> Podium for the 28th<br> Webby Awards</p>
+                <p>Press 4.24.24</p>
+            </div>
+        </div>
+        <hr/>
+        <div class="g51">
+            <div>
+                <img src="g56.PNG"/>
+            </div>
+            <div class="text">
+                <p>What Sofia Coppola Can<br> Teach Us About Shifting<br> Culture </p>
+                <p>Press 4.18.24</p>
+            </div>
+        </div>
+                <hr/>
+        <div class="g51">
+            <div>
+                <img src="g57.PNG"/>
+            </div>
+            <div class="text">
+                <p>What Sofia Coppola Can<br> Teach Us About Shifting<br> Culture </p>
+                <p>Press 4.18.24</p>
+            </div>
+        </div>
+    </div>
+    <div class="g6">
+        <div>
+            <div><h3>B/D&reg;</h3></div>
+            <div><p class="p1">We collaborate with  ambitious brands <br> and people. Let's build.<br><span>biz@basicagency.com</span></p></div>
+        </div>
+        <div class="d">
+            <p>start  in the know </p>
+            <p>social </p>
+            <p>initiatives</p>
+            <p>coffices</p>
+        </div>
+    </div>
+</body>
+</html>
